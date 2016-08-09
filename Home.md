@@ -45,7 +45,7 @@ To simplify the save and revert commands, a file key is not always required.  In
 ---
 
 ##### A note on reserved aliases:
-Quicksave reserves a few file and state aliases for its own use.  These cannot be *SET* by the user, but some may be modified or deleted.
+Quicksave reserves a few file and state names for its own use.  These cannot be set or modified by the user, but some may be deleted.
 
 Reserved file key/aliases:
 - `~last` (alias): This alias always points to the most recently used file key.  It is updated in the background of all commands.
