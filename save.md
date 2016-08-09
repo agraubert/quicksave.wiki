@@ -39,6 +39,7 @@ optional arguments:
 
 Notes:
  - While the 7 character hash prefixes are automatically assigned as aliases, that alias is removed in the unlikely event that a new state (under the same file key) has the same prefix.  Quicksave assumes that if the files are unique, then the sha256 hash is unique, so the full hashses of both states will remain assigned, but the prefix will not.  You may, however, use the alias command to manually reassign the prefix to one of the states.
+
 Examples:
  - `$ quicksave save foo.txt bar baz` (assume the file has been modified and is unique from any other saved state)
   - First checks the absolute filepath and the filename for foo.txt to see if they match a registered file key
