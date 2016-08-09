@@ -12,11 +12,14 @@ optional arguments:
                      freed. The ~trash key is deleted by deleting a new key
                      (overwriting ~trash), manually using delete-key, or
                      with clean
-  - -d, --deduplicate:  Scans the database for state keys which store identical
-                     states of a file under the same file key. Removes all but
-                     one state key from each set of duplicates, and updates
-                     all aliases of the deleted keys to point to the remaining
-                     state key.
+  - -d, --deduplicate:  WARNING: deduplication may take a very long time,
+                       depending on the size of your database as it must
+                       compute hashes for every single state of every single
+                       file in the database. Scans the database for state keys
+                       which store identical states of a file under the same
+                       file key. Removes all but one state key from each set
+                       of duplicates, and updates all aliases of the deleted
+                       keys to point to the remaining state key.
   - -w, --walk-database:  Checks the database file manifest against the list of
                        files visible within the directory. Files found in the
                        database directory that do not exist in the manifest
