@@ -17,3 +17,9 @@ optional arguments:
                      one state key from each set of duplicates, and updates
                      all aliases of the deleted keys to point to the remaining
                      state key.
+  - -w, --walk-database:  Checks the database file manifest against the list of
+                       files visible within the directory. Files found in the
+                       database directory that do not exist in the manifest
+                       are deleted. Files listed in the manifest which cannot
+                       be found in the directory will have their corresponding
+                       state key (and its aliases) deleted
