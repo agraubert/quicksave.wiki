@@ -1,23 +1,21 @@
 # quicksave
 
-A (very) simple file versioning system
-
-__Version:__ 1.0.1
+Welcome to the quicksave wiki!  Documentation for all of the commands offered by quicksave can be accessed through the sidebar or the links below.  Additional notes about general concepts used by quicksave can be found underneath the command list on this page.
 
 ## Commands:
 The following commands are available for quicksave:
-   - `init`, `load-db`
-   - `register`
-   - `save`
-   - `revert`
-   - `alias`
-   - `list`
-   - `delete-key`
-   - `lookup`
-   - `recover`
-   - `show`
-   - `clean`
-   - `help`
+   - [`init`, `load-db`](https://github.com/agraubert/quicksave/wiki/init)
+   - [`register`](https://github.com/agraubert/quicksave/wiki/register)
+   - [`save`](https://github.com/agraubert/quicksave/wiki/save)
+   - [`revert`](https://github.com/agraubert/quicksave/wiki/revert)
+   - [`alias`](https://github.com/agraubert/quicksave/wiki/alias)
+   - [`list`](https://github.com/agraubert/quicksave/wiki/list)
+   - [`delete-key`](https://github.com/agraubert/quicksave/wiki/delete%E2%80%90key)
+   - [`lookup`](https://github.com/agraubert/quicksave/wiki/lookup)
+   - [`recover`](https://github.com/agraubert/quicksave/wiki/recover)
+   - [`show`](https://github.com/agraubert/quicksave/wiki/show)
+   - [`clean`](https://github.com/agraubert/quicksave/wiki/clean)
+   - [`help`](https://github.com/agraubert/quicksave/wiki/help)
 
 ---
 
