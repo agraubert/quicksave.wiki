@@ -19,7 +19,9 @@ optional arguments:
                        which store identical states of a file under the same
                        file key. Removes all but one state key from each set
                        of duplicates, and updates all aliases of the deleted
-                       keys to point to the remaining state key.
+                       keys to point to the remaining state key. Deduplication
+                       will also replace any missing hash aliases for all
+                       remaining states.
   - -w, --walk-database:  Checks the database file manifest against the list of
                        files visible within the directory. Files found in the
                        database directory that do not exist in the manifest
