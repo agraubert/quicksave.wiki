@@ -28,3 +28,5 @@ optional arguments:
                        are deleted. Files listed in the manifest which cannot
                        be found in the directory will have their corresponding
                        state key (and its aliases) deleted
+
+Note: The clean command serves a broad purpose.  In general, the goal is always to reduce the size of the database by removing data where possible.  The --trash and --deduplicate flags do this by removing perfectly valid database entries which are deemed no longer needed.  The other flags, however, work by removing invalid data from the database.  Through normal use, only the --trash and --deduplicate flags should ever be needed, but if the database is externally modified, it can be helpful to use the other flags to clean up invalid data.
