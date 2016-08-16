@@ -36,5 +36,6 @@ optional arguments:
                         Checks the file index for each file key against the
                         filename registered to each state key. The file index
                         is rebuilt using this list of filenames.
+  - --clean-all:           Runs all cleaning subroutines. Equivalent to -tdwasr
 
 Note: The clean command serves a broad purpose.  In general, the goal is always to reduce the size of the database by removing data where possible.  The --trash and --deduplicate flags do this by removing perfectly valid database entries which are deemed no longer needed.  The other flags, however, work by removing invalid data from the database.  Through normal use, only the --trash and --deduplicate flags should ever be needed, but if the database is externally modified, it can be helpful to use the other flags to clean up invalid data.
