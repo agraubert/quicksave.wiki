@@ -16,6 +16,7 @@ The following commands are available for quicksave:
    - [`show`](https://github.com/agraubert/quicksave/wiki/show)
    - [`clean`](https://github.com/agraubert/quicksave/wiki/clean)
    - [`status`](https://github.com/agraubert/quicksave/wiki/status)
+   - [`config`](https://github.com/agraubert/quicksave/wiki/config)
    - [`help`](https://github.com/agraubert/quicksave/wiki/help)
 
 ---
