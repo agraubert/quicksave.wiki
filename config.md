@@ -1,4 +1,4 @@
-##quicksave config
+#####quicksave config
 usage: quicksave config [-h] [--global] [--clear] key [value]
 
 Sets or checks the current configuration of quicksave
