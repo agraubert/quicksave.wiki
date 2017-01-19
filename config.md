@@ -4,8 +4,8 @@ usage: quicksave config [-h] [--global] [--clear] key [value]
 Sets or checks the current configuration of quicksave
 
 positional arguments:
-  key         The name of the setting to check or set
-  value       The value to set. If not specified, read the current setting
+  - key         The name of the setting to check or set
+  - value       The value to set. If not specified, read the current setting
 
 optional arguments:
   - -h, --help:  show this help message and exit
