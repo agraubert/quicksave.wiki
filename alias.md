@@ -2,21 +2,21 @@
 usage: quicksave alias [-h] [-d] link [target] [filekey]
 
 Create, override, or delete an alias for a file or state key. The action taken
-by this command depends on the specific command syntax: '$ quicksave alias <link>
-<target>' creates or overwrites the file key alias <link> to point to the file
-key (or alias) <target>. '$ quicksave alias -d <link>' deletes the file key alias
-<link>. Cannot delete file keys (only aliases). '$ quicksave alias <link> <target>
-<filekey>' creates or overwrites the state key alias <link> to point to the
-state key (or alias) <target> under the file key <file>. '$ quicksave alias -d
-<link> <filekey>' deletes the state key alias <link> under the file key
-<filekey>. Cannot delete state keys (only aliases). To delete authoritative
-file or state keys, use '$ quicksave delete-key <file key> [state key]'
+by this command depends on the specific command syntax: '$ quicksave alias \<link\>
+\<target\>' creates or overwrites the file key alias \<link\> to point to the file
+key (or alias) \<target\>. '$ quicksave alias -d \<link\>' deletes the file key alias
+\<link\>. Cannot delete file keys (only aliases). '$ quicksave alias \<link\> \<target\>
+\<filekey\>' creates or overwrites the state key alias \<link\> to point to the
+state key (or alias) \<target\> under the file key \<filekey\>. '$ quicksave alias -d
+\<link\> \<filekey\>' deletes the state key alias \<link\> under the file key
+\<filekey\>. Cannot delete state keys (only aliases). To delete authoritative
+file or state keys, use '$ quicksave delete-key \<file key\> [state key]'
 
 positional arguments:
   - link:        The alias to create, overwrite, or delete.
-  - target:      The target alias or key that <link> should point to
+  - target:      The target alias or key that \<link\> should point to
   - filekey:     The file key (or alias) containing the desired state key (or
-              alias) <target>
+              alias) \<targe\t>
 
 optional arguments:
   - -h, --help:  show this help message and exit
