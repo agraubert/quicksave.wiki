@@ -5,7 +5,7 @@ Lists all file keys in this database, or all state keys under a provided file
 key (or alias)
 
 positional arguments:
-  filekey               If provided, list all state keys under this file key
+  - filekey               If provided, list all state keys under this file key
                         or alias
 
 optional arguments:
