@@ -33,3 +33,4 @@ optional arguments:
 
 Note:
 - Just as with the save command, revert will attempt to infer a file key based on the absolute file path and the base filename of the target file.  See [the main page](https://github.com/agraubert/quicksave/wiki#a-note-on-key-inference) for a full description of key inference. 
+- You can override the default stashing behavior by setting 'revert.stash' to 0 in the config: `$ quicksave config revert.stash 0`
