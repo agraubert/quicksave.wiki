@@ -31,13 +31,9 @@ optional arguments:
                        applies if the --no-save option is NOT provided) remove
                        all file aliases that have been made to point to ~trash
 
-***
-
 Note:
 - While the default behavior is to always save deleted keys to the appropriate ~trash key, ~trash should not be relied upon for long term storage.  It is merely a failsafe for accidentally deleted keys, and data cannot be guaranteed to remain forever.  Subsequent uses of delete-key will overwrite the appropriate ~trash key, and the clean command with the `-t` option will remove all ~trash keys (the ~trash file key and any ~trash state keys).
-<br>You can override this behavior by setting 'delete.trash' to 0, in the config: `$ quicksave config delete.trash 0`
-
-***
+<br>You can override this behavior by setting 'delete.trash' to 0 in the config: `$ quicksave config delete.trash 0`
 
 Examples:
 - Delete a file key: `$ quicksave delete-key foo`
