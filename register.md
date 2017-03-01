@@ -20,6 +20,7 @@ optional arguments:
 
 Notes:
  - For simplicity, the absolute filepath and the base filename (including extension) are used as aliases for the newly created file key.  When using the save or revert commands, these aliases are used to infer a file key based on the path or name of the target file for the commands (see examples for a specific walkthrough).  The filepath is *always* checked first when inferring a key, so files with the same name but different paths would link to the same key if one one was registered, but different keys if both were registered.
+ - If you wish to disable the default behavior of creating the filename and filepath aliases, you can do so by changing the configuration.  `$ quicksave config inference.norecord 1` will prevent quicksave from recording aliases if inference is disabled.  To disable path-based inference use `$ quicksave config inference.path 0`; for name-based inference use `$ quicksave config inference.name 0`. Note that `inference.norecord` will still record filename aliases if name-based inference is enabled but path-based inference is disabled (the reverse is also true).
 
 Examples:
  - `$ quicksave register foo.txt bar baz -a blorp -a blarg`
