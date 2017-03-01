@@ -46,6 +46,10 @@ To simplify the save and revert commands, a file key is not always required.  In
 
 The reason key inference happens using aliases, is so that the mechanism is exposed to the user.  You can add multiple filepath or file name aliases to the same file key, allowing multiple files to infer the same key.  Alternatively, you can also delete or redirect the automatically created key aliases to adjust key inference as desired.
 
+You can selectively disable key inference by editing the configuration:
+ - `$ quicksave config inference.path 0` will disable key inference via filepath alias
+ - `$ quicksave config inference.name 0` will disable key inference via filename alias
+
 ---
 
 ##### A note on reserved aliases:
