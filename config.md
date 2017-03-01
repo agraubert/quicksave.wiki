@@ -22,6 +22,6 @@ Config values used by quicksave:
 
  - `delete.trash` : A value of 1 (default) or 0 will, respectively, enable or disable automatically saving deleted keys to the ~trash key.
  - `revert.stash` : A value of 1 (default) or 0 will, respectively, enable or disable automatically saving the state of a file to the ~stash key prior to reverting.
- - `inference.norecord` : A value of 1 or 0 (default) will, respectively, prevent or allow the register command to create file key aliases for filepath or filename inference even when those inference types are disabled.
+ - `inference.norecord` : A value of 1 or 0 (default) will, respectively, prevent or allow the register command to create file key aliases for filepath or filename inference when those inference types are disabled.
  - `inference.path` : A value of 1 (default) or 0 will, respectively, enable or disable the system of inferring file keys via filepath alias.  If this is set to 0 **and** `inference.norecord` is set to 1, this will also prevent filepath aliases from being created when registering new files.
  - `inference.name` : A value of 1 (default) or 0 will, respectively, enable or disable the system of inferring file keys via filename alias.  If this is set to 0 **and** `inference.norecord` is set to 1, this will also prevent filename aliases from being created when registering new files.
