@@ -15,6 +15,7 @@ optional arguments:
               and database values are displayed).
   - --clear:     Clear the provided key from the database configuration. This
               does not apply when setting configuration
+  - -l, --list:   List all configuration keys in use.  The 'key' argument is not required when this option is present
 
 ---
 
