@@ -14,26 +14,21 @@ positional arguments:
 
 optional arguments:
   - -h, --help:           show this help message and exit
-  - --no-save:            By default, the most recently deleted file or state key
-                       is saved under the ~trash key (which is a reserved file
-                       key as well as a reserved state key under all file
-                       keys). Using the --no-save option disables this
-                       behavior, however the deleted key will be immediately
-                       and irrecoverably lost. ~trash should not be used for
-                       permanent storage as it may be overwritten frequently.
-                       To recover the ~trash *FILE* key, use '$ quicksave
-                       recover'. To recover the ~trash *STATE* key, use '$
-                       quicksave revert <filename> ~trash' then '$ quicksave
-                       save <filename>'. Note that old aliases of the deleted
-                       state key will not be recovered, and must be set
-                       manually
+  - --save, --trash:      Move the key and its data to ~trash instead of
+                        deleting. Data can be recovered from the ~trash file
+                        key by using quicksave recover. Data can be recovered
+                        from ~trash state keys by using quicksave revert. Data
+                        in a ~trash key will be deleted and overwritten when
+                        another key is deleted and saved to ~trash
+  - --no-save, --no-trash: Opposite of --save. Immediately and irrecoverably
+                        delete the key.
   - -c, --clean-aliases:  If saving a deleted key to ~trash (ie: this option only
                        applies if the --no-save option is NOT provided) remove
                        all file aliases that have been made to point to ~trash
 
 Note:
-- While the default behavior is to always save deleted keys to the appropriate ~trash key, ~trash should not be relied upon for long term storage.  It is merely a failsafe for accidentally deleted keys, and data cannot be guaranteed to remain forever.  Subsequent uses of delete-key will overwrite the appropriate ~trash key, and the clean command with the `-t` option will remove all ~trash keys (the ~trash file key and any ~trash state keys).
-<br>You can override this behavior by setting 'delete.trash' to 0 in the config: `$ quicksave config delete.trash 0`
+- ~trash should not be relied upon for long term storage.  It is merely a failsafe for accidentally deleted keys, and data cannot be guaranteed to remain forever.  Subsequent uses of delete-key will overwrite the appropriate ~trash key, and the clean command with the `-t` option will remove all ~trash keys (the ~trash file key and any ~trash state keys).
+- If none of the `--[no-]stash` or `--[no-]trash` options are provided, quicksave will fall back to its default behavior of saving the selected key to an appropriate ~trash key (deleting the existing ~trash key, if necessary).  You can change the default behavior by setting the configuration key `delete.trash` to `0` or `1` which will disable or enable using ~trash, respectively.
 
 Examples:
 - Delete a file key: `$ quicksave delete-key foo`
