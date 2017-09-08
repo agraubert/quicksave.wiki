@@ -10,7 +10,7 @@ The following commands are available for quicksave:
    - [`revert`](https://github.com/agraubert/quicksave/wiki/revert)
    - [`alias`](https://github.com/agraubert/quicksave/wiki/alias)
    - [`list`](https://github.com/agraubert/quicksave/wiki/list)
-   - [`delete-key`](https://github.com/agraubert/quicksave/wiki/delete%E2%80%90key)
+   - [`delete-key`, `delete`, `rm`](https://github.com/agraubert/quicksave/wiki/delete%E2%80%90key)
    - [`lookup`](https://github.com/agraubert/quicksave/wiki/lookup)
    - [`recover`](https://github.com/agraubert/quicksave/wiki/recover)
    - [`show`](https://github.com/agraubert/quicksave/wiki/show)
