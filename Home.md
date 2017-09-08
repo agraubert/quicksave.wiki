@@ -17,6 +17,8 @@ The following commands are available for quicksave:
    - [`clean`](https://github.com/agraubert/quicksave/wiki/clean)
    - [`status`](https://github.com/agraubert/quicksave/wiki/status)
    - [`config`](https://github.com/agraubert/quicksave/wiki/config)
+   - [`export`, `archive`](https://github.com/agraubert/quicksave/wiki/import-and-export#quicksave-export)
+   - [`import`](https://github.com/agraubert/quicksave/wiki/import-and-export#quicksave-import)
    - [`help`](https://github.com/agraubert/quicksave/wiki/help)
 
 ---
