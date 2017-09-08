@@ -4,22 +4,22 @@ Welcome to the quicksave wiki!  Documentation for all of the commands offered by
 
 ## Commands:
 The following commands are available for quicksave:
-   - [`init`, `load-db`](https://github.com/agraubert/quicksave/wiki/init)
-   - [`register`](https://github.com/agraubert/quicksave/wiki/register)
-   - [`save`](https://github.com/agraubert/quicksave/wiki/save)
-   - [`revert`](https://github.com/agraubert/quicksave/wiki/revert)
    - [`alias`](https://github.com/agraubert/quicksave/wiki/alias)
-   - [`list`](https://github.com/agraubert/quicksave/wiki/list)
+   - [`clean`](https://github.com/agraubert/quicksave/wiki/clean)
+   - [`config`](https://github.com/agraubert/quicksave/wiki/config)
    - [`delete-key`, `delete`, `rm`](https://github.com/agraubert/quicksave/wiki/delete%E2%80%90key)
+   - [`export`, `archive`](https://github.com/agraubert/quicksave/wiki/import-and-export#quicksave-export)
+   - [`help`](https://github.com/agraubert/quicksave/wiki/help)
+   - [`import`](https://github.com/agraubert/quicksave/wiki/import-and-export#quicksave-import)
+   - [`init`, `load-db`](https://github.com/agraubert/quicksave/wiki/init)
+   - [`list`](https://github.com/agraubert/quicksave/wiki/list)
    - [`lookup`](https://github.com/agraubert/quicksave/wiki/lookup)
    - [`recover`](https://github.com/agraubert/quicksave/wiki/recover)
+   - [`register`](https://github.com/agraubert/quicksave/wiki/register)
+   - [`revert`](https://github.com/agraubert/quicksave/wiki/revert)
+   - [`save`](https://github.com/agraubert/quicksave/wiki/save)
    - [`show`](https://github.com/agraubert/quicksave/wiki/show)
-   - [`clean`](https://github.com/agraubert/quicksave/wiki/clean)
    - [`status`](https://github.com/agraubert/quicksave/wiki/status)
-   - [`config`](https://github.com/agraubert/quicksave/wiki/config)
-   - [`export`, `archive`](https://github.com/agraubert/quicksave/wiki/import-and-export#quicksave-export)
-   - [`import`](https://github.com/agraubert/quicksave/wiki/import-and-export#quicksave-import)
-   - [`help`](https://github.com/agraubert/quicksave/wiki/help)
 
 ---
 
