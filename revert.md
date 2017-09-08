@@ -19,18 +19,11 @@ optional arguments:
                         order). If neither the filepath nor the filename match
                         any file key aliases in this database, quicksave will
                         require the user to provide this option.
-  - --no-stash:            Do not save the state under the ~stash state key
-                        before reverting. This is the default if reverting to
-                        ~stash, but stashing is enabled by default in all other cases. If
-                        the file's full sha-256 hash is currently registered
-                        as a state alias, then ~stash will simply alias this
-                        file's true state key. Otherwise, the full state will
-                        be saved under ~stash. The ~stash state key should not
-                        be used for permanent storage as it may be frequently
-                        overwritten. To save the current ~stash state
-                        permanently, use '$ quicksave revert <filename>
-                        ~stash' then '$ quicksave save <filename>'
+  - --stash:            Save the current state of the file to ~stash. This is
+                        the default except when reverting to ~stash.
+  - --no-stash:         Opposite of --stash. This is the default when
+                        reverting to ~stash
 
 Note:
 - Just as with the save command, revert will attempt to infer a file key based on the absolute file path and the base filename of the target file.  See [the main page](https://github.com/agraubert/quicksave/wiki#a-note-on-key-inference) for a full description of key inference. 
-- You can override the default stashing behavior by setting 'revert.stash' to 0 in the config: `$ quicksave config revert.stash 0`
+- If neither `--[no-]stash` option is provided, quicksave will fallback on its default behavior to always use the ~stash unless reverting to ~stash.  You can change the default behavior by setting the configuration key `revert.stash` to `0` or `1` which will disable or enable stashing, respectively.
