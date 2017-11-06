@@ -38,4 +38,6 @@ optional arguments:
                         is rebuilt using this list of filenames.
   - --clean-all:           Runs all cleaning subroutines. Equivalent to -tdwasr
 
-Note: The clean command serves a broad purpose.  In general, the goal is always to reduce the size of the database by removing data where possible.  The --trash and --deduplicate flags do this by removing perfectly valid database entries which are deemed no longer needed.  The other flags, however, work by removing invalid data from the database.  Through normal use, only the --trash and --deduplicate flags should ever be needed, but if the database is externally modified, it can be helpful to use the other flags to clean up invalid data.
+Note: 
+* Due to how special state keys are handled, `~stash` and `~trash` state keys will not have hashes assigned (and therefore their states cannot be compared to other files). You may use `quicksave clean -d` to deduplicate the database, which will also reassign hashes to those states. 
+* The clean command serves a broad purpose.  In general, the goal is always to reduce the size of the database by removing data where possible.  The --trash and --deduplicate flags do this by removing perfectly valid database entries which are deemed no longer needed.  The other flags, however, work by removing invalid data from the database.  Through normal use, only the --trash and --deduplicate flags should ever be needed, but if the database is externally modified, it can be helpful to use the other flags to clean up invalid data.
